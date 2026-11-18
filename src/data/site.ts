@@ -94,7 +94,15 @@ export const skillCategories: SkillCategory[] = [
   {
     title: "Databases",
     icon: Database,
-    skills: ["MySQL", "PostgreSQL", "SQLite"],
+    skills: [
+      "MySQL",
+      "PostgreSQL",
+      "SQLite",
+      "MongoDB",
+      "Mongoose",
+      "Prisma",
+      "Neon",
+    ],
   },
   {
     title: "Tools & Platforms",
@@ -107,6 +115,8 @@ export const skillCategories: SkillCategory[] = [
       "Streamlit",
       "Vercel",
       "Render",
+      "Cloudinary",
+      "Resend",
       "CorelDRAW",
     ],
   },
@@ -202,7 +212,7 @@ export const projects: Project[] = [
   {
     title: "XL Billboards — Inventory & Booking Dashboard",
     description:
-      "A full admin dashboard I built into a live client site (XL Billboards) to run their out-of-home advertising operation. It tracks 70+ billboards across cities, shows a live availability calendar of what's booked, tentative, or free, manages bookings and payments, captures incoming client inquiries with budget and type, and automatically flags campaigns expiring within 30 days so the admin can chase renewals before they lapse.",
+      "A full admin dashboard I built into a live client site (XL Billboards) to run their out-of-home advertising operation. It tracks 25+ billboards across cities, shows a live availability calendar of what's booked, tentative, or free, manages bookings and payments, captures incoming client inquiries with budget and type, and automatically flags campaigns expiring within 30 days so the admin can chase renewals before they lapse.",
     icon: BellRing,
     tech: [
       "Next.js",
@@ -225,18 +235,16 @@ export const projects: Project[] = [
   {
     title: "Style Genie",
     description:
-      "AI-powered wardrobe and outfit recommendation app for the Nigerian market. Users photograph their clothes to build a digital wardrobe, then get outfit recommendations — designed offline-first to work around local connectivity constraints. My final-year capstone project.",
+      "AI-powered wardrobe and outfit recommendation app for the Nigerian market. Users photograph their clothes to build a digital wardrobe, then get AI outfit suggestions and style chat powered by Claude — designed offline-first to work around local connectivity constraints. My final-year capstone project.",
     icon: Sparkles,
     tech: [
-      "React Native",
+      "React Native (Expo)",
       "Node.js",
       "Express",
-      "Python",
-      "ResNet-50",
-      "U2-Net",
-      "OpenCV",
-      "MongoDB Atlas",
-      "AWS S3",
+      "MongoDB",
+      "Mongoose",
+      "JWT",
+      "Claude API",
     ],
     href: "https://github.com/JT-TEGA/style-genie",
     linkLabel: "GitHub",
@@ -261,9 +269,9 @@ export const projects: Project[] = [
   {
     title: "MAXMODE Gadgets & Accessories",
     description:
-      "E-commerce website for a Lagos-based phone and laptop retailer — product catalog and a clean, mobile-first storefront.",
+      "Product catalogue site for a Lagos-based phone and laptop retailer — a clean, mobile-first catalogue where purchases go through WhatsApp. Includes an AI image pipeline that uses Claude Vision to check product photos.",
     icon: Smartphone,
-    tech: ["Next.js", "TypeScript", "Tailwind CSS"],
+    tech: ["Next.js", "TypeScript", "Tailwind CSS", "Claude Vision"],
     href: "",
     linkLabel: "GitHub",
     kind: "code",
